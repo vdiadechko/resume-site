@@ -16,6 +16,7 @@ aws s3 sync . "s3://${BUCKET}/" --delete \
   --exclude "*" --include "*.svg" --include "*.css" --include "*.png" \
   --include "*.jpg" --include "*.webp" --include "*.pdf" --include "*.ico" \
   --exclude ".preview/*" \
+  --exclude "*-private.pdf" \
   --cache-control "public, max-age=86400"
 
 aws cloudfront create-invalidation --distribution-id "${DISTRIBUTION_ID}" --paths "/*" \

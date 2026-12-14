@@ -1,3 +1,5 @@
 .preview/
 .DS_Store
 *.heic
+*-private.pdf
+.phone
